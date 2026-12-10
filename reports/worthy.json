@@ -1,0 +1,290 @@
+{
+  "site": "https://suppliergenteng.web.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/about/",
+      "score": 85
+    },
+    {
+      "url": "/blog/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/12/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/13/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/14/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/15/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/16/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/17/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/18/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/19/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/20/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/21/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/22/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/23/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/24/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/25/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/26/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/27/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/28/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/29/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/30/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/31/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/32/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/design/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-aspal/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-keramik/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/genteng-tanah-liat/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/genteng-aspal/",
+      "score": 87
+    },
+    {
+      "url": "/genteng-keramik/",
+      "score": 90
+    },
+    {
+      "url": "/genteng-metal/",
+      "score": 87
+    },
+    {
+      "url": "/genteng-tanah-liat/",
+      "score": 87
+    },
+    {
+      "url": "/",
+      "score": 90
+    },
+    {
+      "url": "/wp-sierra-architect-project/",
+      "score": 90
+    }
+  ]
+}
